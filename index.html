@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Menentukan karakter yang digunakan -->
+    <meta charset="UTF-8">
+
+    <!-- Membuat tampilan responsif pada perangkat mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Menentukan CSS Bootstrap dari CSS -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+    <title>Form Permohonan</title>
+
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+ 
+<div class="form-container">
+    <div class="header">
+        <h1>FORM PERMOHONAN</h1>
+        <p>Isi formulir di bawah ini dengan lengkap dan benar</p>
+    </div>
+ 
+    <form>
+        <!-- Data Pemohon -->
+        <h3 class="section-title">DATA PEMOHON</h3>
+ 
+        <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" name="nama_lengkap">
+        </div>
+ 
+        <div class="row">
+            <div class="form-group col">
+                <label>NIK</label>
+                <input type="text" name="nik">
+            </div>
+            <div class="form-group col">
+                <label>Tanggal Lahir</label>
+                <input type="date" name="tgl_lahir">
+            </div>
+        </div>
+ 
+        <div class="row">
+            <div class="form-group col">
+                <label>Nomor Telepon</label>
+                <input type="text" name="telepon">
+            </div>
+            <div class="form-group col">
+                <label>Email</label>
+                <input type="email" name="email">
+            </div>
+        </div>
+ 
+        <div class="form-group">
+            <label>Alamat Lengkap</label>
+            <textarea name="alamat" rows="2"></textarea>
+        </div>
+ 
+        <!-- Detail Permohonan -->
+        <h3 class="section-title">DETAIL PERMOHONAN</h3>
+ 
+        <div class="form-group">
+            <label>Jenis Permohonan</label>
+            <input type="text" name="jenis_permohonan">
+        </div>
+ 
+        <div class="form-group">
+            <label>Keperluan / Tujuan</label>
+            <input type="text" name="tujuan">
+        </div>
+ 
+        <div class="row">
+            <div class="form-group col">
+                <label>Tanggal Permohonan</label>
+                <input type="date" name="tgl_permohonan">
+            </div>
+            <div class="form-group col">
+                <label>Prioritas</label>
+                <input type="text" name="prioritas">
+            </div>
+        </div>
+ 
+        <!-- Dokumen Pendukung -->
+        <h3 class="section-title">DOKUMEN PENDUKUNG</h3>
+        <p class="label-small">Dokumen yang Dilampirkan</p>
+        <div class="checkbox-group">
+            <div class="checkbox-item">
+                <input type="checkbox" id="ktp"> 
+                <label for="ktp">Fotokopi KTP</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="kk">
+                 <label for="kk">Kartu Keluarga</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="surat"> 
+                <label for="surat">Surat Pengantar</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="lainnya"> 
+                <label for="lainnya">Dokumen Lainnya</label>
+            </div>
+        </div>
+ 
+        <div class="form-group">
+            <label>Keterangan Tambahan</label>
+            <textarea name="keterangan" rows="2"></textarea>
+        </div>
+        
+        <div class="agreement">
+            <input type="checkbox" required> 
+            <span>Saya menyatakan bahwa data yang saya isi adalah benar dan dapat dipertanggungjawabkan.</span>
+        </div>
+
+        <div class="button">
+            <button type="submit">Simpan</button>
+        </div>
+    </form>
+</div>
+
+    <script src="bootstrap/js/jquery.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
